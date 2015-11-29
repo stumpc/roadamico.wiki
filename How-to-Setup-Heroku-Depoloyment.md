@@ -20,7 +20,7 @@ after_success:
 
 ### In ./travis/after_success.sh
 This is where the main deployment logic will be contained.
-```
+```bash
 git config --global user.email "christian.m.stump@gmail.com"
 git config --global user.name "Christian Stump"
 echo "Host heroku.com" >> ~/.ssh/config
