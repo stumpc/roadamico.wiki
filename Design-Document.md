@@ -24,3 +24,10 @@ Creating a new journey is done by having the user create an HTML page from the W
 
 **Back-end:** 
 The journey back-end is a REST API powered by Express and Node.  This REST API allows the server to listen for HTTP GET, POST, PUT, and DELETE.  Detailed info on how the Journey endpoint works is [here](https://github.com/stumpc/roadamico/wiki/Journey-Endpoint).
+
+### Data
+The Journey data stored within the database is a JSON structured as follows:
+* The id is given to the item when it is added to the database by the database software itself.
+* The name of the journey in string format
+* The Destinations in the journey in string format
+* The HTML of the journey in string format
