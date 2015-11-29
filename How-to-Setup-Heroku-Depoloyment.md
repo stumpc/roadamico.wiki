@@ -32,7 +32,7 @@ if [[ $TRAVIS_PULL_REQUEST == "false" && $TRAVIS_BRANCH == "master" ]]
     gem install heroku
     echo yes | heroku keys:add
     grunt build
-    echo yes | grunt buildcontrol:herokuDev
+    echo yes | grunt buildcontrol:heroku
     heroku keys:remove `cat ~/.ssh/id_rsa.pub | cut -d \  -f 3`
 fi
 
