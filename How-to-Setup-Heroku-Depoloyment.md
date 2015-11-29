@@ -13,7 +13,7 @@ heroku: {
 
 ### In travis.yml 
 This file just needs to be changed to, upon success, run a bash file.  You can change this bash file's name and location to suit your needs, although I can't think of a good reason to do so.
-```
+```ruby
 after_success:
   - bash ./travis/after_success.sh
 ```
