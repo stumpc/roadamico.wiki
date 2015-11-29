@@ -51,6 +51,8 @@ Go to Heroku and look at your account settings, you'll need to obtain your API k
 Add a config variable to your heroku instance: NODE_ENV = production
 
 ### Travis CI
-Login to travis-ci.org, make sure travis is able to access your repo properly.  After doing so you'll need to add your heroku API key to travis as another environment variable.  Go to Travis CI > your-repo-name > Settings > Environment Variables and add a variable with key HEROKU_API_KEY and a value of your heroku API key, that you obtained via logging into heroku.
+Login to travis-ci.org, make sure travis is able to access your repo properly.  After doing so you'll need to add your heroku API key to travis as another environment variable.  
+
+Go to Travis CI > your-repo-name > Settings > Environment Variables and add a variable with key HEROKU_API_KEY and a value of your heroku API key, that you obtained via logging into heroku.
 
 **You are now done!**
