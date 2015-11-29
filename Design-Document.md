@@ -16,10 +16,11 @@ In this project, users create HTML pages via a WYSIWYG editor and save them into
 ## Detailed Definitions
 ### Modules
 The major modules for this project are the journey front-end and back-end modules.
-**Front-end***
+
+**Front-end**
 The journey front-end module is made of two components.  The first is the ability to see and view journeys at <url>/journey, the second is the ability to edit and create journeys at <url>/journey/create.  The first is relatively simple, it queries the database for all available journeys stored within via using an HTTP GET method to /server/api/journey.  It then displays the results.  Viewing a specific journey is done by requesting it's ID from the database by using a HTTP GET method to /server/api/journey/:id.
 
 Creating a new journey is done by having the user create an HTML page from the WYSIWYG editor, and then posting that information to the server using an HTTP POST method to /server/api/journey.  Updating a page is done by using a HTTP PUT method to /server/api/journey/:id.
 
-***Back-end***
+**Back-end**
 The journey back-end is a REST API powered by Express and Node.  This REST API allows the server to listen for HTTP GET, POST, PUT, and DELETE.  Detailed info on how the Journey endpoint works is [here](https://github.com/stumpc/roadamico/wiki/Journey-Endpoint).
