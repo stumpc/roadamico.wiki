@@ -1,4 +1,4 @@
-# The Journey Endpoint
+# Journey Endpoints, Documentation, and Example Requests
 
 The Journey Endpoint (where the REST API is listening for GETs, POSTs, PUTs, etc.) is located at /server/api/journey.
 
