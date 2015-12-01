@@ -18,4 +18,15 @@ Currently there are two separate places of that new users can start at. New user
 2. Click on the **"Get Involved"** button in the middle of the page. You should be brought [here](http://ra-dev.herokuapp.com/curators). This is the "Curator's Landing Page." This page shows information that should be important to the content creators. It tells them what to expect and how to get started.
 3. Click on the **"Check the Blog"** button in the middle of the page. You should be brought [here](http://blog.roadamico.com/). This is the current team blog. Look around as much as you like and read some of the entries created by the other team members! Great, now that you're done press the **"back button"**
 4. Back on the "Curator Landing Page." Click on the **"Be a Curator"** button in the middle of the page. You should be brought [here](http://ra-dev.herokuapp.com/signup). This is the sign up page where you can create a new account with RoadAmico! Please create a new account! Once you've created a new account, you will be brought to a new landing page for new users. There is likely not a lot going on at the moment.
-> As of right now the page is most likely empty and you will have to instead find your way back to the home page or instead click on [this link here](http://ra-dev.herokuapp.com/curators)
+
+> As of right now the page is most likely empty and you will have to instead find your way back to the home page or instead click on [this link here.](http://ra-dev.herokuapp.com)
+
+5. Hopefully you are back to the homepage. As of right now there is likely no clear way to reach the page for lists. This is due to some separate complications not involving anything on the technical side. So instead please [use this link](http://ra-dev.herokuapp.com/lists) to see a view of all the lists. There are likely no current Lists that have been made are the dev environment or your localhost version. Feel free to click on the "[**Create a New List](http://ra-dev.herokuapp.com/lists/create)**" button to create a couple yourself.
+
+> There is a small chance you will experience some Authentication issues. You will know this has occurred if you are redirected to the home page at any point or if none of your Lists show up. This is normally due to some timeout issues that have been difficult to remedy.
+
+6. Now that you've done that please make your way to [this page.](http://ra-dev.herokuapp.com/places) This is a list of all the places currently within the application. There is no visible link to this page either (for the same reasons as the Lists pages above). Feel free to create new places that you might want other people to know about!
+
+> Note: Errors found navigating Lists are also found here.
+
+7. 
