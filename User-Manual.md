@@ -2,12 +2,20 @@
 
 Here I will briefly take you through using the RoadAmico application as it stands right now. I will add some footnotes as well to comment possible issues that might occur as you navigate your way through the application.
 
-# Getting Started
+## Getting Started
 
 Starting off I'm assuming you have done at least one of the two things so far below. Please do so now if you haven't already. The first option will most likely yield the most recent code and changes that have been made, but you will have to go through the manual setup on your own. The second option is easiest as of right now but might it not be completely up to date.
 
 1. Cloned the most recent version of the application from the appropriate repository located [here](https://github.com/stumpc/roadamico) and are currently running a local instance on your machine.
 2. Have gone to the most recently pushed version located at our development site [here](http://ra-dev.herokuapp.com/)
 
-# Landing Page
+## Landing Page
 
+Currently there are two separate places of that new users can start at. New users will be brought directly to the current home page. However, there is also [a landing page specifically for Curators that RoadAmico may be trying to reach out to.](http://ra-dev.herokuapp.com/curators). RoadAmico will ideally utilize these two separate home pages in the future to appropriately adhere to either the _normal users_ or _content creators_. Currently there is little difference in the pages, but as the site grows and it gets closer to launch, these pages will likely be constantly populated with a lot of information pertaining to new interesting journeys or places to visit.
+
+## Step by Step
+1. [**Landing Page:**](http://ra-dev.herokuapp.com/) This page will be what everyone hits first. It shows basic information about the team and the product.
+2. Click on the **"Get Involved"** button in the middle of the page. You should be brought [here](http://ra-dev.herokuapp.com/curators). This is the "Curator's Landing Page." This page shows information that should be important to the content creators. It tells them what to expect and how to get started.
+3. Click on the **"Check the Blog"** button in the middle of the page. You should be brought [here](http://blog.roadamico.com/). This is the current team blog. Look around as much as you like and read some of the entries created by the other team members! Great, now that you're done press the **"back button"**
+4. Back on the "Curator Landing Page." Click on the **"Be a Curator"** button in the middle of the page. You should be brought [here](http://ra-dev.herokuapp.com/signup). This is the sign up page where you can create a new account with RoadAmico! Please create a new account! Once you've created a new account, you will be brought to a new landing page for new users. There is likely not a lot going on at the moment.
+> As of right now the page is most likely empty and you will have to instead find your way back to the home page or instead click on [this link here](http://ra-dev.herokuapp.com/curators)
