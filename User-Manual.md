@@ -33,3 +33,8 @@ Currently there are two separate places of that new users can start at. New user
 
 > Note: Once again, there will be possible errors that have proven very difficult to remedy. Occasionally when saving or updating a new Journey, the Post or Put request will not register for the Destination list and sometimes rarely for the main article itself.
 
+## Final Notes
+
+Feel free to roam around the site and play with things. I have left a handful of the current sites functionality out for various reasons but the guide above goes over the meat of the product and once you've managed to understand everything you've played with so far you should understand the majority of the product.
+
+Cheers
