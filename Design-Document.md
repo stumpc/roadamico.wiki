@@ -1,5 +1,9 @@
 # Design Document
+
 ## Architecture
+
+[Diagram of the Architecture](https://coggle.it/diagram/VfdvWNvMAehejjwu)
+
 RoadAmico is a MEAN-stack web application.  MEAN stands for Mongo, Express, Angular, and Node.  This means that RoadAmico is a full-stack javascript application that runs in conjunction with a Mongo database.  Components are as such:  
 * Mongo: the database that stores all persisted data.  This application uses the database to store any data, and does not write directly to the server's filesystem.
 * Express: a lightweight Node middleware to handle routing, creating APIs, and the like.
