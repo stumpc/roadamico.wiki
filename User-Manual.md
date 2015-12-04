@@ -1,3 +1,9 @@
+# FAQ
+
+## User
+
+## Curators
+
 ## Administrator
 
 ### Heroku
