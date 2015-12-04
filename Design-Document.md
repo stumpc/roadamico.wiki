@@ -17,6 +17,8 @@ Angular speaks via the APIs defined by Express to the Node server.  It does this
 ### Data
 In this project, users create HTML pages via a WYSIWYG editor and save them into the server's database.  These HTML pages can then be retrieved by either themselves or other users via the REST API that exists on the server.
 
+[Journey API Examples Responses and Data Models](https://github.com/stumpc/roadamico/wiki/Important-Journey-Endpoints-Documentation)
+
 ## Detailed Definitions
 ### Modules
 The major modules for this project are the journey front-end and back-end modules.
