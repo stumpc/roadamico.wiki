@@ -1,5 +1,9 @@
 # FAQ
 
+__I've updated my new Journey, but my changes are not saved occasionally. What is going on?__
+
+Occasionally when saving or updating a new Journey, the Post or Put request will not register for the Destination list and sometimes rarely for the main article itself. 
+
 __There used to be a lot more links to places and lists. Where did they go?__
 
 Do to some unforeseen circumstances, RoadAmico has had to go through some last minute changes. The data that you used to see is still available and if you look through the [Design Manual](https://github.com/stumpc/roadamico/wiki/Design-Document) you will be able to find out how to go about this.  
