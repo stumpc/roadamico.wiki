@@ -1,7 +1,18 @@
 # FAQ
 
-## Users
+__There used to be a lot more links to places and lists. Where did they go?__
 
+Do to some unforeseen circumstances, RoadAmico has had to go through some last minute changes. The data that you used to see is still available and if you look through the [Design Manual](https://github.com/stumpc/roadamico/wiki/Design-Document) you will be able to find out how to go about this.  
+
+__I've found Lists and Places but I'm being redirected. What is going on?__
+
+There are a couple of Authorization errors that the development team is trying to fix. These errors are also occasionally due to timeout errors. Please bear with us as we attempt to resolve this issue.
+
+__What is the architecture of RoadAmico?__
+
+[Diagram of the Architecture](https://coggle.it/diagram/VfdvWNvMAehejjwu)
+
+## Users
 
 #### Traveler
 
