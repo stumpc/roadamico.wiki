@@ -1,5 +1,11 @@
 # Test Plan
 
+## Testing the Journey Front-End
+* You should be able to move the google map pane that is shown when loading up an old journey, or creating a new one.
+* When putting new text or images into the editor on a journey creation or edit page, there should be a live or near-live updating view below the editor, showing the result of what is in the editor.
+* Adding a new Destination should put it into the sidebar, and the order of the sidebar should be able to be edited by dragging around the items.
+* Clicking on "Final View" in either a journey creation or editing page should remove the editor and sidebar from view, showing your what a traveller would see upon looking at the journey that is currently being made.
+
 ## New Journey Endpoint
 Documentation on the new journey endpoint can be located [here.](https://github.com/stumpc/roadamico/wiki/Important-Journey-Endpoints-Documentation)
 
