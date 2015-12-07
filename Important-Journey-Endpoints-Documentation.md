@@ -86,9 +86,11 @@ Model:
 {
   name: String,
   html: String,
-  destinations: [String]
+  destinations: [ ]
 }
 ```
+
+The destinations field is an array in MongoDB, understood to be an array of objects.
 
 ***
 
